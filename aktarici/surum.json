@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.9.1/Asistalign-IDS-Aktarici.exe",
-  "sha256": "f6c3e969cc4d9c64a1b60114ef4e914a497489b8d9a60dd645b2d86a1b5003a7",
-  "size": 11949799,
+  "version": "1.9.3",
+  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.9.3/Asistalign-IDS-Aktarici.exe",
+  "sha256": "5cb82b06b8faa818855b2c61e989b1902eca60298b2c3baa77cc572af5354632",
+  "size": 11953452,
   "page": "https://github.com/firatgok/asistalign-ids-aktarici/releases/latest",
-  "notes": "Şifre penceresi kayıtlı şifreyi gösteriyor."
+  "notes": "ClinCheck bağlantıları alınıyor; PDF ve ClinCheck kutuları işaretli geliyor."
 }
