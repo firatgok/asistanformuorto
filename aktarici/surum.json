@@ -1,8 +1,8 @@
 {
-  "version": "1.9.4",
-  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.9.4/Asistalign-IDS-Aktarici.exe",
-  "sha256": "66dccf7de04f2728aeac94bc5a363266fa496cc480d5b8ba6d416c9ff785ecfc",
-  "size": 11955396,
+  "version": "1.10.0",
+  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.10.0/Asistalign-IDS-Aktarici.exe",
+  "sha256": "db1138948376f752b410444dd03fbcbfd56010739ae05de50470bd449e954bbc",
+  "size": 11995517,
   "page": "https://github.com/firatgok/asistalign-ids-aktarici/releases/latest",
-  "notes": "Gönderim raporu ClinCheck bağlantılarını da yazıyor."
+  "notes": "Dental Monitoring ve Dentsoft bağlantıları; küçük ekranda pencere ekrana sığar."
 }
