@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.10.0/Asistalign-IDS-Aktarici.exe",
-  "sha256": "db1138948376f752b410444dd03fbcbfd56010739ae05de50470bd449e954bbc",
-  "size": 11995517,
+  "version": "1.10.2",
+  "url": "https://github.com/firatgok/asistalign-ids-aktarici/releases/download/v1.10.2/Asistalign-IDS-Aktarici.exe",
+  "sha256": "90622bed3a61b427b8f1e304b69104b5f90b4fde5c9bfbe22fd51f8b06534839",
+  "size": 12007151,
   "page": "https://github.com/firatgok/asistalign-ids-aktarici/releases/latest",
-  "notes": "Dental Monitoring ve Dentsoft bağlantıları; küçük ekranda pencere ekrana sığar."
+  "notes": "Dentsoft bağlantıları artık alınıyor; girişler kaydedilirken doğrulanır (Giriş yapıldı / Şifre yanlış)."
 }
